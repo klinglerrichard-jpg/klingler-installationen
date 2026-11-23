@@ -242,6 +242,8 @@ p { margin: 0 0 1em; }
 .footer__grid { display: grid; gap: 2rem; }
 @media (min-width: 800px) { .footer__grid { grid-template-columns: 1.3fr 1fr 1fr 1fr; } }
 .footer__logo { width: 180px; margin-bottom: 1rem; }
+.footer__social a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; }
+.footer__social svg { width: 22px; height: 22px; flex: none; }
 .footer h4 { font-family: var(--font-text); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: #fff; margin: 0 0 1rem; }
 .footer ul { list-style: none; margin: 0; padding: 0; }
 .footer li { margin-bottom: .45rem; }
@@ -546,7 +548,7 @@ button.steckbrief__bild:hover img { transform: scale(1.04); }
 
 .wege { display: grid; gap: 1rem; }
 @media (min-width: 600px) { .wege { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1000px) { .wege { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1100px) { .wege { grid-template-columns: repeat(5, 1fr); } }
 .weg { display: flex; flex-direction: column; gap: .35rem; padding: 1.4rem 1.4rem; background: var(--weiss); border-radius: var(--radius); border-top: 4px solid var(--blau); text-decoration: none; color: var(--anthrazit); box-shadow: 0 4px 18px rgba(31,40,58,.06); transition: transform .2s; }
 .weg:hover { transform: translateY(-3px); color: var(--anthrazit); }
 .weg strong { font-family: var(--font-head); font-size: 1.3rem; font-weight: 500; }
