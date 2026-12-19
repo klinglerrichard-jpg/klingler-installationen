@@ -230,6 +230,10 @@
 
 <main id="inhalt">
 
+  <!-- Feiertags-Serviceplan: blendet sich nach dem Datum in data-bis selbst aus (main.js) -->
+  <a class="feiertage-hinweis" href="#feiertage" data-bis="2027-01-06">
+    <span class="container"><strong>Weihnachten &amp; Neujahr:</strong> Wir sind auch über die Feiertage erreichbar. <span class="feiertage-hinweis__link">Zum Serviceplan</span></span>
+  </a>
   <!-- S1 · Hero -->
   <section class="hero" aria-labelledby="hero-titel">
     <picture class="hero__bild">
@@ -317,6 +321,31 @@
     </div>
   </section>
 
+  <!-- Feiertags-Serviceplan 2026/27 (bis 06.01.2027) -->
+  <section class="section feiertage" id="feiertage" aria-labelledby="feiertage-titel" data-bis="2027-01-06">
+    <div class="container feiertage__box">
+      <div class="feiertage__text">
+        <span class="eyebrow">Feiertage 2026/27</span>
+        <h2 id="feiertage-titel">So erreichen Sie uns über die Feiertage</h2>
+        <p>Auch zwischen Weihnachten und Neujahr sind wir für Sie da. An den Feiertagen hilft unser Notdienst zu den angeführten Zeiten.</p>
+        <p class="feiertage__notdienst">Notdienst<a href="tel:+4353398156" data-tel="kundendienst"><span data-tel-text>+43 5339 8156</span></a></p>
+        <p><a href="assets/pdf/klingler-serviceplan-2026-27.pdf" target="_blank" rel="noopener">Serviceplan als PDF öffnen</a></p>
+        <p class="feiertage__gruss">Frohe Weihnachten und ein gutes neues Jahr!<br>Ihr Team von KLINGLER</p>
+      </div>
+      <table class="feiertage__plan">
+        <thead><tr><th scope="col">Datum</th><th scope="col">Büro &amp; Service</th><th scope="col">Notdienst</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><span>Mo 21.12. –</span> <span>Mi 23.12.</span></th><td>08:00–12:00<br>13:00–17:00</td><td>–</td></tr>
+          <tr class="ist-notdienst"><th scope="row"><span>Do 24.12. –</span> <span>So 27.12.</span></th><td>geschlossen</td><td>08:00–17:00</td></tr>
+          <tr><th scope="row"><span>Mo 28.12. –</span> <span>Mi 30.12.</span></th><td>08:00–12:00<br>13:00–17:00</td><td>–</td></tr>
+          <tr class="ist-notdienst"><th scope="row">Do 31.12.</th><td>08:00–12:00</td><td>12:00–17:00</td></tr>
+          <tr class="ist-notdienst"><th scope="row"><span>Fr 1.1. –</span> <span>So 3.1.</span></th><td>geschlossen</td><td>08:00–17:00</td></tr>
+          <tr><th scope="row"><span>Mo 4.1. –</span> <span>Di 5.1.</span></th><td>08:00–12:00<br>13:00–17:00</td><td>–</td></tr>
+          <tr class="ist-notdienst"><th scope="row">Mi 6.1.</th><td>geschlossen</td><td>08:00–12:00<br>13:00–17:00</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
   <!-- S3 · Vertrauensleiste -->
   <section class="vertrauen" aria-label="KLINGLER in Zahlen">
     <div class="container">
