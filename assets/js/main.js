@@ -23,6 +23,11 @@
     });
   }
 
+  // Zeitlich begrenzte Inhalte: data-bis="JJJJ-MM-TT" = letzter Tag, an dem sie sichtbar sind
+  document.querySelectorAll("[data-bis]").forEach(function (el) {
+    var d = el.getAttribute("data-bis").split("-");
+    if (new Date() >= new Date(+d[0], d[1] - 1, +d[2] + 1)) el.hidden = true;
+  });
   // Mobiles Menü
   var toggle = document.querySelector(".menu-toggle");
   var menu = document.getElementById("mobilmenu");

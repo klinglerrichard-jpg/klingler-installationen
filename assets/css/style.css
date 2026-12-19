@@ -179,6 +179,26 @@ p { margin: 0 0 1em; }
 .stoerung strong { color: var(--warn); }
 .stoerung a { font-weight: 700; white-space: nowrap; }
 
+/* ---------- Feiertags-Serviceplan (Startseite) ---------- */
+.feiertage-hinweis { display: block; background: var(--blau); color: #fff; text-decoration: none; text-align: center; padding: .7rem 0; font-size: 1rem; line-height: 1.45; }
+.feiertage-hinweis:hover { background: var(--blau-dunkel); color: #fff; }
+.feiertage-hinweis .container { display: block; }
+.feiertage-hinweis__link { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; white-space: nowrap; }
+.feiertage { padding-bottom: 0; scroll-margin-top: var(--header-h); }
+.feiertage__box { display: grid; gap: 2rem; }
+.feiertage__box > * { min-width: 0; }
+@media (min-width: 900px) { .feiertage__box { grid-template-columns: 5fr 7fr; gap: 4rem; align-items: center; } }
+.feiertage__notdienst { font-weight: 600; }
+.feiertage__notdienst a { display: block; font-size: 1.6rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.feiertage__gruss { font-family: var(--font-head); font-size: 1.15rem; margin-bottom: 0; }
+.feiertage__plan { width: 100%; border-collapse: collapse; background: var(--weiss); box-shadow: var(--schatten); border-radius: var(--radius); overflow: hidden; font-variant-numeric: tabular-nums; line-height: 1.45; }
+.feiertage__plan th, .feiertage__plan td { text-align: left; padding: .7rem 1.1rem; vertical-align: top; border-bottom: 1px solid var(--stein); }
+.feiertage__plan td, .feiertage__plan th span { white-space: nowrap; }
+.feiertage__plan thead th { background: var(--blau); color: #fff; font-weight: 600; border: 0; }
+.feiertage__plan tbody tr:last-child > * { border-bottom: 0; }
+.feiertage__plan .ist-notdienst { background: var(--blau-hell); }
+.feiertage__plan .ist-notdienst td:last-child { font-weight: 700; color: var(--blau); }
+@media (max-width: 480px) { .feiertage__plan { font-size: .92rem; } .feiertage__plan th, .feiertage__plan td { padding: .6rem .5rem; } }
 /* ---------- Vertrauensleiste ---------- */
 .vertrauen { padding: clamp(40px, 6vw, 64px) 0; }
 .vertrauen__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 1rem; text-align: center; }
